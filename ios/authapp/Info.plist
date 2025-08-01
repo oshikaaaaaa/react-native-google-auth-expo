@@ -27,14 +27,14 @@
       <dict>
         <key>CFBundleURLSchemes</key>
         <array>
-          <string>authapp</string>
+          <string>auth-app</string>
           <string>com.oshiiikaaa.authapp</string>
         </array>
       </dict>
       <dict>
         <key>CFBundleURLSchemes</key>
         <array>
-          <string>com.googleusercontent.apps._some_id_here_</string>
+          <string>com.googleusercontent.apps.377883091500-8dsunnmnppt7ofep90qk401b6i71so5j</string>
         </array>
       </dict>
     </array>
